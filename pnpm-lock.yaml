@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       '@ezuikit/utils-tools':
-        specifier: ^2.0.11
-        version: 2.0.11
+        specifier: ^2.0.12
+        version: 2.0.12
 
 packages:
 
-  '@ezuikit/utils-tools@2.0.11':
-    resolution: {integrity: sha512-yG3wPfVJw9iEkWArwIXbhJc0OP/lH9z5BM+fmEms+RdLS8KDR5NVnKR2mdsVDuMkPC9ycWe1XmYBTSbgeGJDRA==}
+  '@ezuikit/utils-tools@2.0.12':
+    resolution: {integrity: sha512-8vmRbcy4S4fRvberggzv6SwBOV7EEv4LYYCPzdgPujaYeaXog56zKuFMc2FMgMV6TF9EFHRA9fmHTGBYv8LHqg==}
 
 snapshots:
 
-  '@ezuikit/utils-tools@2.0.11': {}
+  '@ezuikit/utils-tools@2.0.12': {}

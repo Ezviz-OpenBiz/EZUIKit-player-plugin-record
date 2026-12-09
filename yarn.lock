@@ -2,7 +2,7 @@
 # yarn lockfile v1
 
 
-"@ezuikit/utils-tools@^2.0.11":
-  version "2.0.11"
-  resolved "https://registry.yarnpkg.com/@ezuikit/utils-tools/-/utils-tools-2.0.11.tgz#331e411d69219d63ae9ed7044cfdca70787a3ee7"
-  integrity sha512-yG3wPfVJw9iEkWArwIXbhJc0OP/lH9z5BM+fmEms+RdLS8KDR5NVnKR2mdsVDuMkPC9ycWe1XmYBTSbgeGJDRA==
+"@ezuikit/utils-tools@^2.0.12":
+  version "2.0.12"
+  resolved "https://registry.yarnpkg.com/@ezuikit/utils-tools/-/utils-tools-2.0.12.tgz#2aaf4a5786ce4f9b2a4bcf8e697c1ee23396ce17"
+  integrity sha512-8vmRbcy4S4fRvberggzv6SwBOV7EEv4LYYCPzdgPujaYeaXog56zKuFMc2FMgMV6TF9EFHRA9fmHTGBYv8LHqg==
