@@ -1,6 +1,6 @@
 {
   "name": "@ezuikit/player-plugin-record",
-  "version": "9.3.1-beta.3",
+  "version": "9.3.1-beta.4",
   "description": "萤石码流本地录制插件",
   "main": "dist/index.js",
   "umd": "dist/index.umd.js",
@@ -19,7 +19,7 @@
   "author": "Ezviz-OpenBiz",
   "license": "MIT",
   "dependencies": {
-    "@ezuikit/utils-tools": "^2.0.12"
+    "@ezuikit/utils-tools": "^2.0.13"
   },
   "publishConfig": {
     "access": "public",
